@@ -1,5 +1,12 @@
 # automia-sitios
 
+> **Estado al 1 dic 2026: Automia está en paro total (decisión de Fernando).**
+> Se retiraron todas las vistas previas de negocios y sus archivos en `datos/`.
+> Siguen en el historial de git por si se retoma. Solo queda publicada
+> `autofacturacion-demo/` (demo con datos sintéticos del portal de autofacturación,
+> que sigue aparte) y `datos/ejemplo-dental.json` como referencia de formato.
+> No se publican demos nuevas mientras dure el paro.
+
 Vistas previas de páginas web que Automia prepara para negocios locales.
 
 Cada carpeta es la vista previa de un negocio. Se arma solo con la información
